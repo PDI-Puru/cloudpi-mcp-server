@@ -1,0 +1,26 @@
+{
+  "name": "cloudpi-mcp-server",
+  "version": "1.0.0",
+  "description": "CloudPi FinOps MCP Server — exposes cost, governance, tags, and automation tools for AI assistants",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "cloudpi-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "axios": "^1.8.2",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.4.0"
+  }
+}
