@@ -1,0 +1,4 @@
+{
+  "name": "CloudPi FinOps MCP Server",
+  "install": "npm ci && npm run build"
+}
