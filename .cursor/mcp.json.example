@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "cloudpi": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "env": {
+        "CLOUDPI_BASE_URL": "https://api.cloudpi.ai",
+        "CLOUDPI_JWT_TOKEN": "<your-token>"
+      }
+    }
+  }
+}
